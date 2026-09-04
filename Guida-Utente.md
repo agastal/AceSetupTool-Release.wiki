@@ -265,6 +265,10 @@ Separatore di campo e separatore decimale usati per importare ed esportare CSV: 
 
 Da qui si aprono le soglie diagnostiche globali e per singola auto usate dalle segnalazioni del capitolo 8, con calibrazione automatica dai propri giri ed esportazione/importazione in JSON.
 
+### Aggiornamenti
+
+Quando è disponibile una versione più recente, un avviso cliccabile compare nella riga di stato in fondo alla finestra principale e porta direttamente qui. Il bottone "Scarica e installa" scarica il pacchetto adatto alla propria installazione (completo o `-net`), ne verifica l'impronta SHA256 pubblicata con la release, poi chiude il programma, installa in modalità silenziosa e lo riavvia sulla nuova versione. Se qualcosa va storto il programma lo segnala e propone di scaricare l'installer a mano dalla pagina delle release su GitHub.
+
 ### Altre opzioni
 
 "Riapri la finestra dove era stata lasciata" ricorda posizione e dimensione della finestra fra un avvio e l'altro; "Copia di sicurezza prima di scrivere un setup" attiva lo snapshot automatico prima del salvataggio descritto al capitolo 5.
@@ -275,7 +279,7 @@ Da qui si aprono le soglie diagnostiche globali e per singola auto usate dalle s
 
 ACE Setup Tool legge i file `.carsetup`, i log di gioco, la telemetria MoTeC esportata e i risultati delle sessioni EVO dalle cartelle locali del gioco. Interpreta i file setup usando tabelle indice → valore misurate direttamente sul gioco, aggrega la telemetria per setup, auto e circuito e la archivia in un database SQLite locale, in `%LOCALAPPDATA%\AceSetupTool\`.
 
-Il programma non implementa una propria telemetria e non trasmette setup, giri, note o dati di guida a server remoti: tutta l'elaborazione avviene sul PC. L'unico traffico di rete previsto è la verifica periodica, sulle release di GitHub, della disponibilità di una versione più recente.
+Il programma non implementa una propria telemetria e non trasmette setup, giri, note o dati di guida a server remoti: tutta l'elaborazione avviene sul PC. Il traffico di rete previsto è la verifica periodica, sulle release di GitHub, della disponibilità di una versione più recente, più il download dell'installer quando si sceglie di aggiornare dal bottone in Impostazioni.
 
 ---
 
@@ -303,4 +307,4 @@ ACE Setup Tool è un progetto indipendente e non ufficiale. Non è affiliato, ap
 
 ---
 
-*ACE Setup Tool — Guida Utente, versione 1.0.2 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guida Utente, versione 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*

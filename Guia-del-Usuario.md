@@ -265,6 +265,10 @@ El separador de campo y el separador decimal usados para importar y exportar CSV
 
 Desde aquí se abren los umbrales de diagnóstico globales y por coche usados por los avisos del capítulo 8, con calibración automática a partir de las propias vueltas y exportación/importación en JSON.
 
+### Actualizaciones
+
+Cuando hay una versión más reciente disponible, aparece un aviso pulsable en la barra de estado, al pie de la ventana principal, que lleva directamente aquí. El botón "Descargar e instalar" descarga el paquete adecuado para la instalación actual (completo o `-net`), verifica la suma SHA256 publicada con la release, luego cierra el programa, instala en modo silencioso y lo reinicia con la nueva versión. Si algo falla, el programa lo indica y ofrece la página de la release en GitHub para descargar el instalador manualmente.
+
 ### Otras opciones
 
 "Reabrir la ventana donde se dejó" recuerda la posición y el tamaño de la ventana entre un inicio y otro; "Copia de seguridad antes de escribir un reglaje" activa la instantánea automática antes de guardar descrita en el capítulo 5.
@@ -275,7 +279,7 @@ Desde aquí se abren los umbrales de diagnóstico globales y por coche usados po
 
 ACE Setup Tool lee los archivos `.carsetup`, los registros del juego, la telemetría MoTeC exportada y los resultados de las sesiones EVO desde las carpetas locales del juego. Interpreta los archivos de reglaje usando tablas índice → valor medidas directamente en el juego, agrega la telemetría por reglaje, coche y circuito, y la archiva en una base de datos SQLite local, en `%LOCALAPPDATA%\AceSetupTool\`.
 
-El programa no implementa su propia telemetría ni transmite reglajes, vueltas, notas o datos de conducción a servidores remotos: todo el procesamiento ocurre en el PC. El único tráfico de red previsto es una comprobación periódica, contra las releases de GitHub, de si hay disponible una versión más reciente.
+El programa no implementa su propia telemetría ni transmite reglajes, vueltas, notas o datos de conducción a servidores remotos: todo el procesamiento ocurre en el PC. El tráfico de red previsto es una comprobación periódica, contra las releases de GitHub, de si hay disponible una versión más reciente, más la descarga del instalador cuando se elige actualizar con el botón de Ajustes.
 
 ---
 
@@ -303,4 +307,4 @@ ACE Setup Tool es un proyecto independiente y no oficial. No está afiliado, res
 
 ---
 
-*ACE Setup Tool — Guia del Usuario, version 1.0.2 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guia del Usuario, version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*

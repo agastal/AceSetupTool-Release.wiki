@@ -265,6 +265,10 @@ The field separator and decimal separator used to import and export CSV: by defa
 
 This is where the global and per-car diagnostic thresholds used by the findings in chapter 8 are opened, with automatic calibration from a driver's own laps and export/import as JSON.
 
+### Updates
+
+When a newer version is available, a clickable notice appears in the status bar at the bottom of the main window and leads straight here. The "Download and install" button downloads the package that matches the current installation (full or `-net`), verifies the SHA256 checksum published with the release, then closes the program, installs silently and restarts it on the new version. If anything goes wrong the program reports it and offers the release page on GitHub to download the installer by hand.
+
 ### Other options
 
 "Reopen the window where it was left" remembers window position and size between launches; "Back up a setup before writing to it" enables the automatic snapshot before saving described in chapter 5.
@@ -275,7 +279,7 @@ This is where the global and per-car diagnostic thresholds used by the findings 
 
 ACE Setup Tool reads `.carsetup` files, game logs, exported MoTeC telemetry and EVO session results from the game's local folders. It interprets setup files using index-to-value tables measured directly on the game, aggregates telemetry by setup, car and track, and archives it in a local SQLite database, in `%LOCALAPPDATA%\AceSetupTool\`.
 
-The program does not implement its own telemetry and does not transmit setups, laps, notes or driving data to remote servers: all processing happens on the PC. The only network traffic expected is a periodic check, against GitHub releases, for a newer version being available.
+The program does not implement its own telemetry and does not transmit setups, laps, notes or driving data to remote servers: all processing happens on the PC. The expected network traffic is a periodic check, against GitHub releases, for a newer version being available, plus the installer download when choosing to update from the button in Settings.
 
 ---
 
@@ -303,4 +307,4 @@ ACE Setup Tool is an independent, unofficial project. It is not affiliated with,
 
 ---
 
-*ACE Setup Tool — User Guide, version 1.0.2 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — User Guide, version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*

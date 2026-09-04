@@ -265,6 +265,10 @@ Feldtrennzeichen und Dezimaltrennzeichen, die zum Importieren und Exportieren vo
 
 Hier werden die globalen und fahrzeugspezifischen Diagnoseschwellenwerte geöffnet, die von den Befunden aus Kapitel 8 verwendet werden, mit automatischer Kalibrierung aus den eigenen Runden und Export/Import als JSON.
 
+### Aktualisierungen
+
+Wenn eine neuere Version verfügbar ist, erscheint unten in der Statusleiste des Hauptfensters ein anklickbarer Hinweis, der direkt hierher führt. Die Schaltfläche „Herunterladen und installieren" lädt das zur aktuellen Installation passende Paket herunter (vollständig oder `-net`), prüft die mit der Release veröffentlichte SHA256-Prüfsumme, schließt dann das Programm, installiert im Hintergrund und startet es mit der neuen Version neu. Geht dabei etwas schief, meldet das Programm dies und bietet die Release-Seite auf GitHub an, um das Installationsprogramm von Hand herunterzuladen.
+
 ### Weitere Optionen
 
 „Fenster dort wieder öffnen, wo es verlassen wurde" merkt sich Position und Größe des Fensters zwischen den Starts; „Sicherungskopie vor dem Schreiben eines Setups" aktiviert den in Kapitel 5 beschriebenen automatischen Schnappschuss vor dem Speichern.
@@ -275,7 +279,7 @@ Hier werden die globalen und fahrzeugspezifischen Diagnoseschwellenwerte geöffn
 
 ACE Setup Tool liest `.carsetup`-Dateien, Spiel-Logs, exportierte MoTeC-Telemetrie und EVO-Sitzungsergebnisse aus den lokalen Ordnern des Spiels. Es interpretiert Setup-Dateien anhand von Index-zu-Wert-Tabellen, die direkt am Spiel gemessen wurden, aggregiert die Telemetrie nach Setup, Auto und Strecke und archiviert sie in einer lokalen SQLite-Datenbank, unter `%LOCALAPPDATA%\AceSetupTool\`.
 
-Das Programm implementiert keine eigene Telemetrie und überträgt weder Setups, Runden, Notizen noch Fahrdaten an entfernte Server: Die gesamte Verarbeitung erfolgt auf dem PC. Der einzige zu erwartende Netzwerkverkehr ist eine periodische Prüfung bei den GitHub-Releases, ob eine neuere Version verfügbar ist.
+Das Programm implementiert keine eigene Telemetrie und überträgt weder Setups, Runden, Notizen noch Fahrdaten an entfernte Server: Die gesamte Verarbeitung erfolgt auf dem PC. Der zu erwartende Netzwerkverkehr ist eine periodische Prüfung bei den GitHub-Releases, ob eine neuere Version verfügbar ist, sowie der Download des Installationsprogramms, wenn über die Schaltfläche in den Einstellungen aktualisiert wird.
 
 ---
 
@@ -303,4 +307,4 @@ ACE Setup Tool ist ein unabhängiges, inoffizielles Projekt. Es ist weder mit Ku
 
 ---
 
-*ACE Setup Tool — Benutzerhandbuch, Version 1.0.2 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Benutzerhandbuch, Version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*

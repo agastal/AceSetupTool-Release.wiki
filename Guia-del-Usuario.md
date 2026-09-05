@@ -118,6 +118,8 @@ Los parámetros se organizan en subpestañas: **Neumáticos** (presión, camber,
 
 *Subpestaña Neumáticos: presión, camber y convergencia de cada rueda, con el resumen de vueltas registradas para el reglaje abierto.*
 
+Junto a camber, convergencia y presión, un pequeño icono de rueda inclinada muestra de un vistazo si cada valor está dentro de su ventana configurada, con un color según el caso, en lugar de tener que leer cada número para saberlo.
+
 ![Editor de los parámetros de suspensión](images/02-setup-sospensioni.png)
 
 *Subpestaña Suspensión: dureza de muelles y topes para cada rueda.*
@@ -165,6 +167,8 @@ Cuando el coche tiene configurada una ventana de presión en caliente explícita
 ## 6. Pestaña En vivo
 
 Mientras Assetto Corsa Evo está en ejecución, la pestaña En vivo lee su Shared Memory y muestra en tiempo real la sesión, los tiempos, los datos del vehículo, los neumáticos y la electrónica, sin salir del juego. Cuando el juego no está iniciado, la pestaña simplemente espera y el resto del programa sigue funcionando con normalidad: no es un requisito para usar las demás pestañas.
+
+La bandera de carrera activa — verde, amarilla, azul, roja, blanca, negra, a cuadros y otras — se muestra como un icono de color en lugar de tener que leerla solo en el juego, junto con el tiempo que queda antes de que termine la sesión en curso, cuando el juego lo indica.
 
 Sobre los datos en bruto, un panel de **comentarios y sugerencias** compara la vuelta en curso con las anteriores — mejora o pérdida de tiempo, ganancias y pérdidas por sector, velocidad media, uso del freno — en cuanto hay disponible al menos una vuelta de referencia válida. La Shared Memory de ACE solo está disponible en Windows.
 
@@ -307,4 +311,4 @@ ACE Setup Tool es un proyecto independiente y no oficial. No está afiliado, res
 
 ---
 
-*ACE Setup Tool — Guia del Usuario, version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guia del Usuario, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*

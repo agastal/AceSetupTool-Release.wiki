@@ -118,6 +118,8 @@ Parameters are organised into sub-tabs: **Tyres** (pressure, camber, toe, caster
 
 *Tyres sub-tab: pressure, camber and toe for each wheel, with the summary of laps recorded for the open setup.*
 
+Next to camber, toe and pressure, a small tilted-wheel icon shows at a glance whether each value sits inside its configured window, colour-coded, instead of having to read every number to tell.
+
 ![Suspension parameter editor](images/02-setup-sospensioni.png)
 
 *Suspension sub-tab: spring and bumpstop rates for each wheel.*
@@ -165,6 +167,8 @@ When an explicit hot-pressure window is configured for the car (in Settings → 
 ## 6. Live tab
 
 While Assetto Corsa Evo is running, the Live tab reads its Shared Memory and shows session, timing, vehicle, tyre and electronics data in real time, without leaving the game. When the game is not running, the tab simply waits and the rest of the program keeps working normally: it is not a requirement for using the other tabs.
+
+The active race flag — green, yellow, blue, red, white, black, checkered, and more — shows as a coloured badge instead of only in the game itself, together with how much time is left before the current session ends, when the game reports it.
 
 Above the raw data, a **comments and suggestions** panel compares the current lap with previous ones — improving or losing time, gaining or losing per sector, average speed, brake use — as soon as at least one valid reference lap is available. ACE's Shared Memory is available on Windows only.
 
@@ -307,4 +311,4 @@ ACE Setup Tool is an independent, unofficial project. It is not affiliated with,
 
 ---
 
-*ACE Setup Tool — User Guide, version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — User Guide, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*

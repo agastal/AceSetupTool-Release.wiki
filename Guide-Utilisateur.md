@@ -118,6 +118,8 @@ Les paramètres sont organisés en sous-onglets : **Pneus** (pression, carrossag
 
 *Sous-onglet Pneus : pression, carrossage et parallélisme pour chaque roue, avec le récapitulatif des tours enregistrés pour le réglage ouvert.*
 
+À côté du carrossage, du parallélisme et de la pression, une petite icône de roue inclinée indique en un coup d'œil si chaque valeur se situe dans sa plage configurée, avec une couleur adaptée, plutôt que de devoir lire chaque chiffre pour le savoir.
+
 ![Éditeur des paramètres de suspension](images/02-setup-sospensioni.png)
 
 *Sous-onglet Suspension : raideur des ressorts et des butées pour chaque roue.*
@@ -165,6 +167,8 @@ Lorsqu'une plage de pression à chaud explicite est configurée pour la voiture 
 ## 6. Onglet Direct
 
 Pendant qu'Assetto Corsa Evo est en cours d'exécution, l'onglet Direct lit sa Shared Memory et affiche en temps réel la session, les temps, les données du véhicule, les pneus et l'électronique, sans quitter le jeu. Quand le jeu n'est pas démarré, l'onglet attend simplement et le reste du programme continue de fonctionner normalement : ce n'est pas un prérequis pour utiliser les autres onglets.
+
+Le drapeau de course actif — vert, jaune, bleu, rouge, blanc, noir, à damiers et autres — s'affiche sous forme d'icône colorée au lieu de devoir le lire uniquement dans le jeu, avec le temps restant avant la fin de la session en cours, quand le jeu le communique.
 
 Au-dessus des données brutes, un panneau de **commentaires et suggestions** compare le tour en cours aux précédents — gain ou perte de temps, gains et pertes par secteur, vitesse moyenne, utilisation du frein — dès qu'au moins un tour de référence valide est disponible. La Shared Memory d'ACE n'est disponible que sous Windows.
 
@@ -307,4 +311,4 @@ ACE Setup Tool est un projet indépendant et non officiel. Il n'est ni affilié 
 
 ---
 
-*ACE Setup Tool — Guide de l'Utilisateur, version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guide de l'Utilisateur, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*

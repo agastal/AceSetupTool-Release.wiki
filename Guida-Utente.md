@@ -118,6 +118,8 @@ I parametri sono organizzati in sotto-schede: **Gomme** (pressione, campanatura,
 
 *Sotto-scheda Gomme: pressione, campanatura e convergenza per ogni ruota, con il riepilogo dei giri registrati per il setup aperto.*
 
+Accanto a campanatura, convergenza e pressione, una piccola icona a ruota inclinata mostra a colpo d'occhio se ciascun valore rientra nella finestra configurata, colorata di conseguenza, invece di dover leggere ogni numero per saperlo.
+
 ![Editor dei parametri delle sospensioni](images/02-setup-sospensioni.png)
 
 *Sotto-scheda Sospensioni: rigidità delle molle e dei bumpstop per ciascuna ruota.*
@@ -165,6 +167,8 @@ Quando per l'auto è configurata una finestra di pressione a caldo esplicita (in
 ## 6. Scheda Live
 
 Mentre Assetto Corsa Evo è in esecuzione, la scheda Live legge la sua Shared Memory e mostra in tempo reale sessione, tempi, dati del veicolo, pneumatici ed elettronica, senza dover uscire dal gioco. Quando il gioco non è avviato, la scheda resta in attesa e il resto del programma continua a funzionare normalmente: non è un requisito per usare le altre schede.
+
+La bandiera di gara attiva — verde, gialla, blu, rossa, bianca, nera, a scacchi e altre — viene mostrata come un'icona colorata invece di doverla leggere solo a schermo nel gioco, insieme a quanto tempo resta prima che la sessione in corso finisca, quando il gioco lo comunica.
 
 Sopra ai dati grezzi, un pannello di **commenti e suggerimenti** confronta il giro in corso con quelli precedenti — miglioramento o peggioramento del tempo, guadagni e perdite per settore, velocità media, uso del freno — non appena è disponibile almeno un giro di riferimento valido. La Shared Memory di ACE è disponibile solo su Windows.
 
@@ -307,4 +311,4 @@ ACE Setup Tool è un progetto indipendente e non ufficiale. Non è affiliato, ap
 
 ---
 
-*ACE Setup Tool — Guida Utente, versione 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guida Utente, versione 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*

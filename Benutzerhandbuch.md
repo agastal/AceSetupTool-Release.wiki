@@ -118,6 +118,8 @@ Die Parameter sind in Unterregisterkarten organisiert: **Reifen** (Druck, Sturz,
 
 *Unterregisterkarte Reifen: Druck, Sturz und Vorspur für jedes Rad, mit einer Zusammenfassung der für das geöffnete Setup aufgezeichneten Runden.*
 
+Neben Sturz, Vorspur und Druck zeigt ein kleines, geneigtes Rad-Symbol auf einen Blick und farblich gekennzeichnet, ob jeder Wert innerhalb seines konfigurierten Bereichs liegt, statt jede Zahl einzeln lesen zu müssen.
+
 ![Editor für Fahrwerksparameter](images/02-setup-sospensioni.png)
 
 *Unterregisterkarte Fahrwerk: Feder- und Anschlagraten für jedes Rad.*
@@ -165,6 +167,8 @@ Ist für das Auto ein expliziter Heißdruckbereich konfiguriert (unter Einstellu
 ## 6. Registerkarte Live
 
 Während Assetto Corsa Evo läuft, liest die Registerkarte Live dessen Shared Memory und zeigt Sitzung, Zeiten, Fahrzeugdaten, Reifen und Elektronik in Echtzeit an, ohne das Spiel zu verlassen. Ist das Spiel nicht gestartet, wartet die Registerkarte einfach, und der Rest des Programms funktioniert normal weiter: Es ist keine Voraussetzung für die Nutzung der anderen Registerkarten.
+
+Die aktive Rennflagge — grün, gelb, blau, rot, weiß, schwarz, kariert und weitere — wird als farbiges Symbol angezeigt, statt sie nur im Spiel selbst ablesen zu müssen, zusammen mit der verbleibenden Zeit bis zum Ende der laufenden Sitzung, sofern das Spiel sie meldet.
 
 Über den Rohdaten vergleicht ein Panel mit **Kommentaren und Vorschlägen** die aktuelle Runde mit vorherigen — Zeitgewinn oder -verlust, Gewinne und Verluste pro Sektor, Durchschnittsgeschwindigkeit, Bremsnutzung — sobald mindestens eine gültige Referenzrunde verfügbar ist. Die Shared Memory von ACE ist nur unter Windows verfügbar.
 
@@ -307,4 +311,4 @@ ACE Setup Tool ist ein unabhängiges, inoffizielles Projekt. Es ist weder mit Ku
 
 ---
 
-*ACE Setup Tool — Benutzerhandbuch, Version 1.1.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Benutzerhandbuch, Version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*

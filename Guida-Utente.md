@@ -136,6 +136,8 @@ I campi che il gioco ricalcola da solo — ad esempio i valori aerodinamici deri
 
 **Esporta PDF** produce una scheda stampabile con tutti i valori correnti del setup, comprese le eventuali modifiche non ancora salvate: quelle vengono segnalate con un asterisco e una legenda a fondo pagina, così la scheda riflette sempre esattamente ciò che si vede a schermo.
 
+**Apri cartella** apre Esplora risorse sulla cartella del setup selezionato, con il file `.carsetup` già evidenziato, per copiarlo, archiviarlo o condividerlo senza doverlo cercare.
+
 > [!WARNING]
 > **Copia di sicurezza automatica**
 >
@@ -172,6 +174,8 @@ La bandiera di gara attiva — verde, gialla, blu, rossa, bianca, nera, a scacch
 
 Sopra ai dati grezzi, un pannello di **commenti e suggerimenti** confronta il giro in corso con quelli precedenti — miglioramento o peggioramento del tempo, guadagni e perdite per settore, velocità media, uso del freno — non appena è disponibile almeno un giro di riferimento valido. La Shared Memory di ACE è disponibile solo su Windows.
 
+Quando l'auto esce dai box, o all'inizio di una nuova sessione, Live confronta l'elettronica caricata in macchina (TC1, TC2, ABS, mappa motore e ripartizione di frenata) con i setup salvati per l'auto e il circuito aperti nella scheda Setup: se uno solo corrisponde, la scheda Setup lo seleziona da sola, così mostra sempre il setup effettivamente in uso. Se più setup hanno la stessa elettronica la selezione resta invariata.
+
 ---
 
 ## 7. Scheda Confronto
@@ -204,6 +208,8 @@ Raccoglie le statistiche calcolate dall'archivio locale di telemetria e log, org
 *Sotto-scheda "Per setup": tempi, pressioni, temperature e consumo aggregati per ogni setup usato sull'auto e il circuito selezionati.*
 
 **Per setup** aggrega giri utili, tempo migliore e mediano, pressioni a caldo, quota del giro sul bumpstop, temperature dei freni e consumo per ciascun setup provato su auto e circuito scelti; **Per sessione** mostra lo stesso tipo di dati raggruppati per sessione di gioco; **Per telemetria** apre il confronto animato descritto più sotto.
+
+Nella tabella **Per setup** i setup sono ordinati per tempo migliore e accanto a ogni tempo mediano compare un pallino colorato: verde se la mediana è entro lo 0,5% della migliore della tabella, ambra fino al 2%, rosso oltre; grigio quando non c'è una mediana da confrontare. Se la telemetria MoTeC di un setup manca o è incompleta, i suoi tempi vengono presi dal log del gioco.
 
 ### Classifiche EVO
 
@@ -311,4 +317,4 @@ ACE Setup Tool è un progetto indipendente e non ufficiale. Non è affiliato, ap
 
 ---
 
-*ACE Setup Tool — Guida Utente, versione 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guida Utente, versione 1.3.0 — Copyright (c) 2026 Adriano Gastaldello.*

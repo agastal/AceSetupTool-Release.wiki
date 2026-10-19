@@ -136,6 +136,8 @@ Felder, die das Spiel selbst neu berechnet — etwa abgeleitete aerodynamische W
 
 **PDF exportieren** erzeugt ein druckbares Blatt mit allen aktuellen Werten des Setups, einschließlich noch nicht gespeicherter Änderungen: Diese werden mit einem Sternchen und einer Legende am Seitenende gekennzeichnet, sodass das Blatt immer genau das widerspiegelt, was am Bildschirm zu sehen ist.
 
+**Ordner öffnen** öffnet den Datei-Explorer im Ordner des ausgewählten Setups, mit der bereits markierten `.carsetup`-Datei, um sie ohne Suchen zu kopieren, zu archivieren oder zu teilen.
+
 > [!WARNING]
 > **Automatische Sicherung**
 >
@@ -172,6 +174,8 @@ Die aktive Rennflagge — grün, gelb, blau, rot, weiß, schwarz, kariert und we
 
 Über den Rohdaten vergleicht ein Panel mit **Kommentaren und Vorschlägen** die aktuelle Runde mit vorherigen — Zeitgewinn oder -verlust, Gewinne und Verluste pro Sektor, Durchschnittsgeschwindigkeit, Bremsnutzung — sobald mindestens eine gültige Referenzrunde verfügbar ist. Die Shared Memory von ACE ist nur unter Windows verfügbar.
 
+Wenn das Auto die Box verlässt oder eine neue Sitzung beginnt, vergleicht Live die im Auto geladene Elektronik (TC1, TC2, ABS, Motorkennfeld und Bremsbalance) mit den gespeicherten Setups für das in der Setup-Registerkarte geöffnete Auto und die Strecke: Passt genau eines, wählt die Setup-Registerkarte es automatisch aus und zeigt so immer das tatsächlich verwendete Setup. Haben mehrere Setups dieselbe Elektronik, bleibt die Auswahl unverändert.
+
 ---
 
 ## 7. Registerkarte Vergleichen
@@ -204,6 +208,8 @@ Sammelt die aus dem lokalen Telemetrie- und Log-Speicher berechneten Statistiken
 *Unterregisterkarte „Nach Setup": Rundenzeiten, Drücke, Temperaturen und Verbrauch, aggregiert für jedes auf dem gewählten Auto und der Strecke verwendete Setup.*
 
 **Nach Setup** aggregiert nutzbare Runden, beste und mediane Zeit, Heißdrücke, den Anteil der Runde auf dem Anschlag, Bremstemperaturen und Verbrauch für jedes auf dem gewählten Auto und der Strecke ausprobierte Setup; **Nach Sitzung** zeigt dieselbe Art von Daten, gruppiert nach Spielsitzung; **Nach Telemetrie** öffnet den unten beschriebenen animierten Vergleich.
+
+In der Tabelle **Nach Setup** sind die Setups nach Bestzeit sortiert, und neben jeder Medianzeit erscheint ein farbiger Punkt: grün, wenn der Median höchstens 0,5 % über dem besten Median der Tabelle liegt, gelb bis 2 %, rot darüber; grau, wenn kein Median zum Vergleich vorhanden ist. Fehlt die MoTeC-Telemetrie eines Setups oder ist sie unvollständig, werden seine Zeiten aus dem Spiel-Log übernommen.
 
 ### EVO-Klassifikationen
 
@@ -311,4 +317,4 @@ ACE Setup Tool ist ein unabhängiges, inoffizielles Projekt. Es ist weder mit Ku
 
 ---
 
-*ACE Setup Tool — Benutzerhandbuch, Version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Benutzerhandbuch, Version 1.3.0 — Copyright (c) 2026 Adriano Gastaldello.*

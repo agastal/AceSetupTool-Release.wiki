@@ -136,6 +136,8 @@ Los campos que el juego recalcula por sí mismo — por ejemplo los valores aero
 
 **Exportar PDF** genera una hoja imprimible con todos los valores actuales del reglaje, incluidos los cambios aún no guardados: estos se marcan con un asterisco y una leyenda al pie de página, de modo que la hoja siempre refleja exactamente lo que se ve en pantalla.
 
+**Abrir carpeta** abre el Explorador de archivos en la carpeta del reglaje seleccionado, con el archivo `.carsetup` ya resaltado, para copiarlo, archivarlo o compartirlo sin buscarlo.
+
 > [!WARNING]
 > **Copia de seguridad automática**
 >
@@ -172,6 +174,8 @@ La bandera de carrera activa — verde, amarilla, azul, roja, blanca, negra, a c
 
 Sobre los datos en bruto, un panel de **comentarios y sugerencias** compara la vuelta en curso con las anteriores — mejora o pérdida de tiempo, ganancias y pérdidas por sector, velocidad media, uso del freno — en cuanto hay disponible al menos una vuelta de referencia válida. La Shared Memory de ACE solo está disponible en Windows.
 
+Cuando el coche sale del box, o al inicio de una nueva sesión, En vivo compara la electrónica cargada en el coche (TC1, TC2, ABS, mapa motor y reparto de frenada) con los reglajes guardados para el coche y el circuito abiertos en la pestaña Reglaje: si solo uno coincide, la pestaña Reglaje lo selecciona sola, de modo que siempre muestra el reglaje realmente en uso. Si varios reglajes tienen la misma electrónica, la selección no cambia.
+
 ---
 
 ## 7. Pestaña Comparar
@@ -204,6 +208,8 @@ Reúne las estadísticas calculadas a partir del almacén local de telemetría y
 *Subpestaña "Por reglaje": tiempos, presiones, temperaturas y consumo agregados para cada reglaje usado en el coche y circuito seleccionados.*
 
 **Por reglaje** agrega vueltas útiles, tiempo mejor y mediano, presiones en caliente, cuota de la vuelta sobre el tope, temperaturas de frenos y consumo de cada reglaje probado en el coche y circuito elegidos; **Por sesión** muestra el mismo tipo de datos agrupados por sesión de juego; **Por telemetría** abre la comparación animada descrita más abajo.
+
+En la tabla **Por reglaje** los reglajes se ordenan por mejor tiempo y junto a cada tiempo mediano aparece un punto de color: verde si la mediana está dentro del 0,5% de la mejor de la tabla, ámbar hasta el 2%, rojo por encima; gris cuando no hay mediana que comparar. Si falta la telemetría MoTeC de un reglaje o está incompleta, sus tiempos se toman del registro del juego.
 
 ### Clasificaciones EVO
 
@@ -311,4 +317,4 @@ ACE Setup Tool es un proyecto independiente y no oficial. No está afiliado, res
 
 ---
 
-*ACE Setup Tool — Guia del Usuario, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guia del Usuario, version 1.3.0 — Copyright (c) 2026 Adriano Gastaldello.*

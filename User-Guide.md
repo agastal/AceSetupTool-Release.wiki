@@ -136,6 +136,8 @@ Fields the game recomputes on its own — for example derived aerodynamic values
 
 **Export PDF** produces a printable sheet with all the current values of the setup, including any changes not yet saved: those are flagged with an asterisk and a legend at the bottom of the page, so the sheet always reflects exactly what is on screen.
 
+**Open folder** opens File Explorer on the selected setup's folder with the `.carsetup` file already highlighted, so you can copy, archive or share it without searching.
+
 > [!WARNING]
 > **Automatic backup**
 >
@@ -172,6 +174,8 @@ The active race flag — green, yellow, blue, red, white, black, checkered, and 
 
 Above the raw data, a **comments and suggestions** panel compares the current lap with previous ones — improving or losing time, gaining or losing per sector, average speed, brake use — as soon as at least one valid reference lap is available. ACE's Shared Memory is available on Windows only.
 
+When the car leaves the pit box, or at the start of a new session, Live compares the electronics loaded in the car (TC1, TC2, ABS, engine map and brake bias) with the setups saved for the car and track open in the Setup tab: if exactly one matches, the Setup tab selects it automatically, so it always shows the setup actually in use. If several setups share the same electronics, the selection is left unchanged.
+
 ---
 
 ## 7. Compare tab
@@ -204,6 +208,8 @@ Gathers the statistics computed from the local telemetry and log store, organise
 *"By setup" sub-tab: lap times, pressures, temperatures and fuel use aggregated for every setup used on the selected car and track.*
 
 **By setup** aggregates useful laps, best and median time, hot pressures, share of the lap on the bumpstop, brake temperatures and fuel consumption for each setup tried on the chosen car and track; **By session** shows the same kind of data grouped by game session; **By telemetry** opens the animated comparison described below.
+
+In the **By setup** table setups are sorted by best time, and a coloured dot appears next to each median time: green if the median is within 0.5% of the best median in the table, amber up to 2%, red beyond; grey when there is no median to compare. If a setup's MoTeC telemetry is missing or incomplete, its times are taken from the game log instead.
 
 ### EVO classifications
 
@@ -311,4 +317,4 @@ ACE Setup Tool is an independent, unofficial project. It is not affiliated with,
 
 ---
 
-*ACE Setup Tool — User Guide, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — User Guide, version 1.3.0 — Copyright (c) 2026 Adriano Gastaldello.*

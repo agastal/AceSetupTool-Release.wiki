@@ -136,6 +136,8 @@ Les champs que le jeu recalcule lui-même — par exemple les valeurs aérodynam
 
 **Exporter en PDF** produit une fiche imprimable avec toutes les valeurs actuelles du réglage, y compris les modifications pas encore enregistrées : celles-ci sont signalées par un astérisque et une légende en bas de page, de sorte que la fiche reflète toujours exactement ce qui est affiché à l'écran.
 
+**Ouvrir le dossier** ouvre l'Explorateur de fichiers sur le dossier du réglage sélectionné, avec le fichier `.carsetup` déjà mis en évidence, pour le copier, l'archiver ou le partager sans le chercher.
+
 > [!WARNING]
 > **Sauvegarde automatique**
 >
@@ -172,6 +174,8 @@ Le drapeau de course actif — vert, jaune, bleu, rouge, blanc, noir, à damiers
 
 Au-dessus des données brutes, un panneau de **commentaires et suggestions** compare le tour en cours aux précédents — gain ou perte de temps, gains et pertes par secteur, vitesse moyenne, utilisation du frein — dès qu'au moins un tour de référence valide est disponible. La Shared Memory d'ACE n'est disponible que sous Windows.
 
+Quand la voiture quitte le stand, ou au début d'une nouvelle session, l'onglet Direct compare l'électronique chargée dans la voiture (TC1, TC2, ABS, cartographie moteur et répartition de freinage) avec les réglages enregistrés pour la voiture et le circuit ouverts dans l'onglet Réglage : si un seul correspond, l'onglet Réglage le sélectionne automatiquement et affiche ainsi toujours le réglage réellement utilisé. Si plusieurs réglages ont la même électronique, la sélection reste inchangée.
+
 ---
 
 ## 7. Onglet Comparer
@@ -204,6 +208,8 @@ Rassemble les statistiques calculées à partir du stockage local de télémétr
 *Sous-onglet « Par réglage » : temps, pressions, températures et consommation agrégés pour chaque réglage utilisé sur la voiture et le circuit sélectionnés.*
 
 **Par réglage** agrège les tours utiles, le meilleur temps et le temps médian, les pressions à chaud, la part du tour passée sur la butée, les températures des freins et la consommation pour chaque réglage essayé sur la voiture et le circuit choisis ; **Par session** affiche le même type de données regroupées par session de jeu ; **Par télémétrie** ouvre la comparaison animée décrite ci-dessous.
+
+Dans le tableau **Par réglage**, les réglages sont triés par meilleur temps et un point coloré apparaît à côté de chaque temps médian : vert si la médiane est à moins de 0,5 % de la meilleure du tableau, ambre jusqu'à 2 %, rouge au-delà ; gris lorsqu'il n'y a pas de médiane à comparer. Si la télémétrie MoTeC d'un réglage est absente ou incomplète, ses temps sont repris du journal du jeu.
 
 ### Classements EVO
 
@@ -311,4 +317,4 @@ ACE Setup Tool est un projet indépendant et non officiel. Il n'est ni affilié 
 
 ---
 
-*ACE Setup Tool — Guide de l'Utilisateur, version 1.2.0 — Copyright (c) 2026 Adriano Gastaldello.*
+*ACE Setup Tool — Guide de l'Utilisateur, version 1.3.0 — Copyright (c) 2026 Adriano Gastaldello.*
